@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:14:52Z",
+  "updated_at": "2026-11-30T17:09:47Z",
   "reports": [
     {
       "title": "Lexy",
@@ -84,6 +84,18 @@
       "published_at": "2026-11-27",
       "indexed_at": "2026-11-27",
       "expires_at": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "title": "Maggie",
+      "source": "Lost.ca",
+      "url": "https://lost.ca/pet/L-726009-maggie-dog-havanese-ottawa",
+      "type": "lost",
+      "area": "Lowertown",
+      "description": "Chocolate-coloured Havanese, listed as medium-sized; escaped through an open gate.",
+      "checked_at": "2026-11-30",
+      "published_at": "2026-11-30",
+      "indexed_at": "2026-11-30",
+      "expires_at": "2026-12-20T00:00:00.000Z"
     }
   ]
 }
