@@ -1,3 +1,18 @@
 {
-  "reports": []
+  "reports": [
+    {
+      "title": "Cooper",
+      "source": "Lost.ca",
+      "url": "https://lost.ca/pet/L-449998-cooper-dog-german-shorthaired-ottawa",
+      "type": "lost",
+      "area": "The Glebe",
+      "description": "White German Shorthaired Pointer, large; reported missing November 11, 2026.",
+      "checked_at": "2026-11-30",
+      "published_at": "2026-11-11",
+      "indexed_at": "2026-11-25",
+      "expires_at": "2026-12-01T00:00:00.000Z",
+      "archived_at": "2026-12-01T00:09:29Z",
+      "reason": "expired"
+    }
+  ]
 }
