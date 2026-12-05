@@ -13,6 +13,20 @@
       "expires_at": "2026-12-01T00:00:00.000Z",
       "archived_at": "2026-12-01T00:09:29Z",
       "reason": "expired"
+    },
+    {
+      "title": "Lexi",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/ottawa/comments/1xwyih9/eacaped_dogs/",
+      "type": "lost",
+      "area": "Greely / south Ottawa",
+      "description": "Female husky reported missing after escaping an enclosure. The other husky was recovered; Lexi remained missing in the latest visible update.",
+      "checked_at": "2026-11-26",
+      "published_at": "2026-11-15",
+      "indexed_at": "2026-11-26",
+      "expires_at": "2026-12-05T00:00:00.000Z",
+      "archived_at": "2026-12-05T00:10:03Z",
+      "reason": "expired"
     }
   ]
 }
