@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T08:00:46Z",
+  "updated_at": "2026-12-08T23:02:00Z",
   "reports": [
     {
       "title": "Lexy",
@@ -84,6 +84,18 @@
       "published_at": "2026-12-06",
       "indexed_at": "2026-12-06",
       "expires_at": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "title": "Lucy",
+      "source": "Lost.ca",
+      "url": "https://lost.ca/pet/L-920034-lucy-dog-havanese-ottawa",
+      "type": "lost",
+      "area": "Old Ottawa South",
+      "description": "Small cream-coloured Havanese; may return to familiar walking routes.",
+      "checked_at": "2026-12-08",
+      "published_at": "2026-12-08",
+      "indexed_at": "2026-12-08",
+      "expires_at": "2026-12-28T00:00:00.000Z"
     }
   ]
 }
