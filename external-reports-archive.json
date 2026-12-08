@@ -27,6 +27,20 @@
       "expires_at": "2026-12-05T00:00:00.000Z",
       "archived_at": "2026-12-05T00:10:03Z",
       "reason": "expired"
+    },
+    {
+      "title": "Hazel",
+      "area": "Westboro",
+      "description": "Brown and white Scottish Terrier",
+      "url": "https://lost.ca/pet/L-479834-hazel-dog-scottish-terrier-ottawa",
+      "source": "Lost.ca",
+      "type": "lost",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "indexed_at": "2026-11-25",
+      "expires_at": "2026-12-08T00:00:00.000Z",
+      "archived_at": "2026-12-08T00:18:10Z",
+      "reason": "expired"
     }
   ]
 }
