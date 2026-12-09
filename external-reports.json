@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:02:00Z",
+  "updated_at": "2026-12-09T06:10:56Z",
   "reports": [
     {
       "title": "Lexy",
@@ -8,7 +8,7 @@
       "type": "lost",
       "area": "Cumberland / Orléans",
       "description": "Large black and brown German Shepherd, listed missing in the Cumberland and Orléans area.",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "published_at": "2026-11-21",
       "indexed_at": "2026-11-25",
       "expires_at": "2026-12-11T00:00:00.000Z"
@@ -68,7 +68,7 @@
       "area": "Centretown",
       "description": "Medium white Beagle reported missing after leaving through an open gate.",
       "source": "Lost.ca",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "published_at": "2026-12-06",
       "indexed_at": "2026-12-06",
       "expires_at": "2026-12-26T00:00:00.000Z"
@@ -92,7 +92,7 @@
       "type": "lost",
       "area": "Old Ottawa South",
       "description": "Small cream-coloured Havanese; may return to familiar walking routes.",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "published_at": "2026-12-08",
       "indexed_at": "2026-12-08",
       "expires_at": "2026-12-28T00:00:00.000Z"
