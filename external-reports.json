@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:10:56Z",
+  "updated_at": "2026-12-11T04:10:56Z",
   "reports": [
     {
       "title": "Finn",
@@ -92,7 +92,7 @@
       "type": "lost",
       "area": "Westboro",
       "description": "Large brown-and-white Saint Bernard reported missing; may be hiding nearby.",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "published_at": "2026-12-09",
       "indexed_at": "2026-12-09",
       "expires_at": "2026-12-29T00:00:00.000Z"
