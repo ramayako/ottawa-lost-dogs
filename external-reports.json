@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:10:56Z",
+  "updated_at": "2026-12-12T05:10:57Z",
   "reports": [
     {
       "title": "Finn",
@@ -56,7 +56,7 @@
       "area": "Centretown",
       "description": "Medium white Beagle reported missing after leaving through an open gate.",
       "source": "Lost.ca",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "published_at": "2026-12-06",
       "indexed_at": "2026-12-06",
       "expires_at": "2026-12-26T00:00:00.000Z"
@@ -80,7 +80,7 @@
       "type": "lost",
       "area": "Old Ottawa South",
       "description": "Small cream-coloured Havanese; may return to familiar walking routes.",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "published_at": "2026-12-08",
       "indexed_at": "2026-12-08",
       "expires_at": "2026-12-28T00:00:00.000Z"
@@ -92,7 +92,7 @@
       "type": "lost",
       "area": "Westboro",
       "description": "Large brown-and-white Saint Bernard reported missing; may be hiding nearby.",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "published_at": "2026-12-09",
       "indexed_at": "2026-12-09",
       "expires_at": "2026-12-29T00:00:00.000Z"
