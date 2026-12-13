@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:10:56Z",
+  "updated_at": "2026-12-13T14:10:56Z",
   "reports": [
     {
       "title": "Finn",
@@ -96,6 +96,18 @@
       "published_at": "2026-12-09",
       "indexed_at": "2026-12-09",
       "expires_at": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "title": "Chocolate-coloured dog spotted",
+      "source": "Lost.ca",
+      "url": "https://lost.ca/pet/F-510588-dog-chocolate-ottawa",
+      "type": "unknown",
+      "area": "Wellington Village",
+      "description": "Medium-sized brown dog seen wandering alone; finder did not take it into custody.",
+      "checked_at": "2026-12-13",
+      "published_at": "2026-12-13",
+      "indexed_at": "2026-12-13",
+      "expires_at": "2027-01-02T00:00:00.000Z"
     }
   ]
 }
