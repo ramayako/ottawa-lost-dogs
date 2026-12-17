@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-16T23:10:55Z",
+  "updated_at": "2026-12-17T00:10:56Z",
   "reports": [
-    {
-      "title": "Hank",
-      "source": "Lost.ca",
-      "url": "https://lost.ca/pet/L-676433-hank-dog-staffordshire-bull-ottawa",
-      "type": "lost",
-      "area": "Lowertown",
-      "description": "Medium-sized black Staffordshire Bull Terrier, reportedly timid with unfamiliar people.",
-      "checked_at": "2026-12-07",
-      "published_at": "2026-11-27",
-      "indexed_at": "2026-11-27",
-      "expires_at": "2026-12-17T00:00:00.000Z"
-    },
     {
       "title": "Maggie",
       "source": "Lost.ca",
